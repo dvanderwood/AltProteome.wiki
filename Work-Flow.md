@@ -2,8 +2,13 @@
 
 ![Workflow figure](https://github.com/dvanderwood/AltProteome/blob/master/images/altorfs_2.png?raw=true)
 
+**Generation of search database
 
-<<<<<<< Updated upstream
+We used the UniProt _Homo sapiens_ proteomes and concatenated the _in silico_ generated altORFs to generate a single search database file. Further using SearchGUI, a statistical tool that integrates searches from multiple database search engines for protein identification. 
+
+**Search Parameters
+We used the default SearchGUI parameters for spectrum Matching, Spectrum Annotation, PTM localization, PSM scoring etc. We filtered the peptide lengths between 8-10 amino acids allowing a Precursor Devaition of 10 ppm. 
+
 Automation of the SearchGui and Peptide Shaker processes was done using [search_shaker_auto_server.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/search_shaker_auto_server.py) and a simple bash loop over each individual fractionation file.
 
 
@@ -15,13 +20,3 @@ After the reports for each fraction were processed by Peptide Shaker scripts wer
 * Determine the number of total confident proteins identified across all fractions via [protein_report_parser_confidents.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_report_parser_confidents.py)
 * Parse out all alternative ORFs identified, confident or doubtful, for each fraction via [protein_report_parser.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_report_parser.py)
 * Combine all confident and doubtful identified alternative ORFs from all the fractions into two files, one for the confident and one for doubtful proteins, via [protein_parsed_combiner.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_parsed_combiner.py)
-=======
-**Generation of search database
-
-We used the UniProt _Homo sapiens_ proteomes and concatenated the _in silico_ generated altORFs to generate a single search database file. Further using SearchGUI, a statistical tool that integrates searches from multiple database search engines for protein identification. 
-
-**Search Parameters
-We used the default SearchGUI parameters for spectrum Matching, Spectrum Annotation, PTM localization, PSM scoring etc. We filtered the peptide lengths between 8-10 amino acids allowing a Precursor Devaition of 10 ppm. 
-
-
->>>>>>> Stashed changes
