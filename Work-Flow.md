@@ -7,7 +7,7 @@
 We used the UniProt _Homo sapiens_ proteomes and concatenated the _in silico_ generated altORFs to generate a single search database file. Further using SearchGUI, a statistical tool that integrates searches from multiple database search engines for protein identification. 
 
 ## Search Parameters
-We used the default SearchGUI parameters for spectrum Matching, Spectrum Annotation, PTM localization, PSM scoring etc. We filtered the peptide lengths between 8-10 amino acids allowing a Precursor Devaition of 10 ppm. 
+We used the default SearchGUI parameters for spectrum Matching, Spectrum Annotation, PTM localization, PSM scoring etc. We filtered the peptide lengths between 8-10 amino acids allowing a Precursor Deviation of 10 ppm. For Validation levels we allowed a 1% FDR at the PSM, peptide and protein levels.
 
 Automation of the SearchGui and Peptide Shaker processes was done using [search_shaker_auto_server.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/search_shaker_auto_server.py) and a simple bash loop over each individual fractionation file.
 
