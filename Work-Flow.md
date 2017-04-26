@@ -3,6 +3,9 @@
 ![Workflow figure](https://github.com/dvanderwood/AltProteome/blob/master/images/altorfs_2.png?raw=true)
 
 
+Automation of the SearchGui and Peptide Shaker processes was done using [search_shaker_auto_server.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/search_shaker_auto_server.py) and a simple bash loop over each individual fractionation file.
+
+
 ## Post Pipeline Processing
 
 After the reports for each fraction were processed by Peptide Shaker scripts were prepared to parse through and pull out the relevant data. The aforementioned scripts are located in the [python scripts](https://github.com/dvanderwood/AltProteome/tree/master/python_scripts) folder.
