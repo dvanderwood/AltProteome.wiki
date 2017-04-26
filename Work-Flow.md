@@ -12,6 +12,10 @@ We used the default SearchGUI parameters for spectrum Matching, Spectrum Annotat
 
 The search settings can be examined in detail in [Hs_mock_test_ref+altorfs.par](https://github.com/dvanderwood/AltProteome/blob/master/searchgui_and_peptideshaker_info/Hs_mock_test_ref%2Baltorfs.par).
 
+## Dataset 
+
+For our anaylses we used the Wan _et.al_ (2) human fractionation datasets. [ProteomeXchange dataset link](http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD002322)
+We specifically focused on 2 human (HEK and HeLa cell lines) fraction datasets for our project.
 
 ## Automation
 
