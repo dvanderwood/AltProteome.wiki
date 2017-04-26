@@ -4,7 +4,7 @@
 
 ## Generation of Search Database
 
-We used the UniProt _Homo sapiens_ proteomes and concatenated the _in silico_ generated altORFs to generate a single search database file. Further using SearchGUI, a statistical tool that integrates searches from multiple database search engines for protein identification. 
+We used the UniProt _Homo sapiens_ proteomes and concatenated the _in silico_ generated altORFs to generate a single search database file. Further using [SearchGUI](http://compomics.github.io/projects/searchgui.html), a statistical tool that integrates searches from multiple database search engines for protein identification. Results were processed using [PeptideShaker](http://compomics.github.io/projects/searchgui.html).
 
 ## Search Parameters
 
@@ -19,7 +19,7 @@ We specifically focused on 2 human (HEK and HeLa cell lines) fraction datasets f
 
 ## Work Flow Automation
 
-Automation of the SearchGui and Peptide Shaker processes was done using [search_shaker_auto_server.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/search_shaker_auto_server.py) and a simple bash loop over each individual fractionation file.
+Automation of the SearchGui and PeptideShaker processes was done using [search_shaker_auto_server.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/search_shaker_auto_server.py) and a simple bash loop over each individual fractionation file.
 
 
 ## Post Pipeline Processing
