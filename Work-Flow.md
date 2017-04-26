@@ -2,7 +2,7 @@
 
 ![Workflow figure](https://github.com/dvanderwood/AltProteome/blob/master/images/altorfs_2.png?raw=true)
 
-## Generation of search database
+## Generation of Search Database
 
 We used the UniProt _Homo sapiens_ proteomes and concatenated the _in silico_ generated altORFs to generate a single search database file. Further using SearchGUI, a statistical tool that integrates searches from multiple database search engines for protein identification. 
 
