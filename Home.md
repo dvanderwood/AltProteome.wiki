@@ -7,3 +7,5 @@ We will extend this to already existing mass spectrometry based proteomics and/o
 ## **Defining Alternative ORFs**
 
 ![AltORF Figure](https://github.com/dvanderwood/AltProteome/blob/master/images/Altorfs_1.png?raw=true)
+
+Figure 1. Canonical mRNA
