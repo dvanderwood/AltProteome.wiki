@@ -17,7 +17,7 @@ The search settings can be examined in detail in [Hs_mock_test_ref+altorfs.par](
 For our anaylses we used the Wan _et.al_ (2) human fractionation datasets. [ProteomeXchange dataset link](http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD002322)
 We specifically focused on 2 human (HEK and HeLa cell lines) fraction datasets for our project.
 
-## Automation
+## Work Flow Automation
 
 Automation of the SearchGui and Peptide Shaker processes was done using [search_shaker_auto_server.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/search_shaker_auto_server.py) and a simple bash loop over each individual fractionation file.
 
