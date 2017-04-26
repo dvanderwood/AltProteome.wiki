@@ -2,11 +2,11 @@
 
 ![Workflow figure](https://github.com/dvanderwood/AltProteome/blob/master/images/altorfs_2.png?raw=true)
 
-**Generation of search database
+## Generation of search database
 
 We used the UniProt _Homo sapiens_ proteomes and concatenated the _in silico_ generated altORFs to generate a single search database file. Further using SearchGUI, a statistical tool that integrates searches from multiple database search engines for protein identification. 
 
-**Search Parameters
+## Search Parameters
 We used the default SearchGUI parameters for spectrum Matching, Spectrum Annotation, PTM localization, PSM scoring etc. We filtered the peptide lengths between 8-10 amino acids allowing a Precursor Devaition of 10 ppm. 
 
 Automation of the SearchGui and Peptide Shaker processes was done using [search_shaker_auto_server.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/search_shaker_auto_server.py) and a simple bash loop over each individual fractionation file.
