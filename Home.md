@@ -4,6 +4,6 @@ As DNA sequencing platforms are increasingly becoming faster, massively parallel
 We will extend this to already existing mass spectrometry based proteomics and/or expression data to identify the fraction of the proteome translating alternative ORFs in various human cell types. Further this pipeline can be extended to different model organisms (including Saccharomyces cerevisiae, Drosophila melanogaster, and Mus musculus ). We propose using a variety of bioinformatics techniques including statistical search tools like SearchGUI and PeptideShaker to mine available proteome data to discover alternative proteins resulting from translation of alternative ORFs.
 
 
-## **Defining an Alternative ORF**
+## **Defining Alternative ORFs**
 
 ![AltORF Figure](https://github.com/dvanderwood/AltProteome/blob/master/images/Altorfs_1.png?raw=true)
