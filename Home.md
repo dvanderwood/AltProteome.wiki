@@ -11,4 +11,4 @@ We will extend this to already existing mass spectrometry based proteomics and/o
 Figure 1. Canonical mRNA
 
 
-We have chosen to define altORFs as sequences with a start codon in the UTRs and overlapping with reference ORFs inclusive of all reading frames. We curated ~125,000 possible protein sequences generated from in silico translation from Vanderperre _et.al_(1).
+We have chosen to define altORFs as sequences with a start codon in the UTRs and overlapping with reference ORFs inclusive of all reading frames greater than 40 codons. We curated ~125,000 possible protein sequences generated from in silico translation from Vanderperre _et.al_(1).
