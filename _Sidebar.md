@@ -1,7 +1,7 @@
 # Overview
 [[Home]]
 
-[[WorkFlow]]
+[[Workflow]]
 
 [[Results]]
 
