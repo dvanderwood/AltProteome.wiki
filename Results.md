@@ -11,7 +11,7 @@ From our analysis we found only 2 unique peptides mapping confidently to 2 AltOR
 
 # Future Directions
 
-As Vanderperre _et.al_ have shown the presence of AltORFs _in vivo_ further validation with multiple fractionation experiments would be required to confidently identify alternatively translated reading frames. Reducing the search space by filtering out known proteins or validating poorly identified proteins with confident spectra may help with the search algorithms performing better in detecting (presumably) AltORFs that are translated at a lower level. Our pipeline can be extended to other proteomics datasets to understand differences in the alternative proteome if existent. 
+As Vanderperre _et.al_ have shown the presence of AltORFs _in vivo_ further validation with multiple fractionation experiments would be required to confidently identify alternatively translated reading frames. Reducing the search space by filtering out known proteins or validating poorly identified proteins with confident spectra may improve the performance of the search algorithms in detecting AltORFs (presumably) translated at lower levels. Our pipeline can be further extended to other proteomics datasets to understand differences in the alternative proteome if existent. 
 
 
 
