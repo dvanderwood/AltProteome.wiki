@@ -1,6 +1,6 @@
-#Drew Vanderwood
+# Drew Vanderwood
 <dvanderwood@gmail.com>
 
 
-#Riddhiman K Garge
+# Riddhiman K Garge
 <riddhimankg@utexas.edu>
