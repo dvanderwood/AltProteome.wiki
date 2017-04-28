@@ -1,4 +1,6 @@
-## [Drew Vanderwood](dvanderwood@gmail.com)
+## Drew Vanderwood
+<dvanderwood@gmail.com>
 
 
-## [Riddhiman K Garge](riddhimankg@utexas.edu)
+## Riddhiman K Garge
+<riddhimankg@utexas.edu>
