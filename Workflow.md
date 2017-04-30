@@ -27,6 +27,10 @@ Automation of the SearchGui and PeptideShaker processes was done using [search_s
 After the reports for each fraction were processed by Peptide Shaker, scripts were prepared to parse through and pull out the relevant data. These scripts are located in the [python scripts](https://github.com/dvanderwood/AltProteome/tree/master/python_scripts) folder.
 
 ### Post Processing Steps
-* Determine the number of total confident proteins identified across all fractions via [protein_report_parser_confidents.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_report_parser_confidents.py).
-* Parse out all alternative ORFs identified, confident or doubtful, for each fraction via [protein_report_parser.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_report_parser.py).
-* Combine all confident and doubtful identified alternative ORFs from all the fractions into two files, one for the confident and one for doubtful proteins, via [protein_parsed_combiner.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_parsed_combiner.py).
+* Determine the number of total confident proteins identified across all fractions via [protein_report_parser_confidents.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_report_parser_confidents.py). Equivalent scripts for peptide and psi counts are located in the scripts folder.
+* Parse out all altORFs identified, confident or doubtful, for each fraction via [protein_report_parser.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_report_parser.py).
+* Combine all confident and doubtful identified altORFs from all the fractions into two files, one for the confident and one for doubtful proteins, via [protein_parsed_combiner.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_parsed_combiner.py).
+* Check for unique confident, altORFs via [combined_protein_parsed_unique_checker.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/combined_protein_parsed_unique_checker.py).
+* Check for overlaps between the altORFs identified in each data set via [overlap.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/overlap.py).
+* Find all the peptides related to the unique, confident altORFS via [peptide_report_parser_by_protein.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/peptide_report_parser_by_protein.py).
+* Check confident altORFs identified versus Vanderperre et.al's AltORF results via [comparisons.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/comparisons.py).
