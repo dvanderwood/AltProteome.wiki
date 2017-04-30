@@ -1,4 +1,4 @@
-## Drew Vanderwood
+## Drew Vander Wood
 <dvanderwood@gmail.com>
 
 
