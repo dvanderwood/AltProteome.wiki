@@ -2,7 +2,7 @@
 
 ![Results figure](https://github.com/dvanderwood/AltProteome/blob/master/images/Alt_orfs_results.png?raw=true)
 
-After running our SearchGUI and PeptideShaker pipeline on the HEK and HeLa fractionation datasets, we were independently able to identify ~2900 and ~1900 proteins respectively. The figure above also describes the distribution of Peptide and PSM counts across the two datasets. As shown in the figure below, we found evidence for only 13 confidently identified AltORFs from a starting database of ~130,000 sequences.
+After running our SearchGUI and PeptideShaker pipeline on the HEK and HeLa fractionation datasets, we were independently able to identify ~2400 and ~1900 proteins respectively. The figure above also describes the distribution of Peptide and PSM counts across the two datasets. As shown in the figure below, we found evidence for only 13 confidently identified AltORFs from a starting database of ~130,000 sequences.
 
 ![Stats figure](https://github.com/dvanderwood/AltProteome/blob/master/images/Stats_alt_orfs.png?raw=true)
 
