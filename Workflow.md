@@ -24,7 +24,7 @@ Automation of the SearchGui and PeptideShaker processes was done using [search_s
 
 ## Post Pipeline Processing
 
-After the reports for each fraction were processed by Peptide Shaker scripts were prepared to parse through and pull out the relevant data. The aforementioned scripts are located in the [python scripts](https://github.com/dvanderwood/AltProteome/tree/master/python_scripts) folder.
+After the reports for each fraction were processed by Peptide Shaker, scripts were prepared to parse through and pull out the relevant data. These scripts are located in the [python scripts](https://github.com/dvanderwood/AltProteome/tree/master/python_scripts) folder.
 
 ### Post Processing Steps
 * Determine the number of total confident proteins identified across all fractions via [protein_report_parser_confidents.py](https://github.com/dvanderwood/AltProteome/blob/master/python_scripts/protein_report_parser_confidents.py).
