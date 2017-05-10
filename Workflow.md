@@ -4,7 +4,7 @@
 
 ## Generation of Search Database
 
-We used the UniProt _Homo sapiens_ proteomes and concatenated the _in silico_ generated altORFs to generate a single search [database file](https://github.com/dvanderwood/AltProteome/blob/master/searchgui_and_peptideshaker_info/Human_UniProt_Ref_Accession_with_altorfs_concatenated_target_decoy.fasta). Further using [SearchGUI](http://compomics.github.io/projects/searchgui.html), a statistical tool that integrates results from multiple database search algorithms for protein identification. Results were processed using [PeptideShaker](http://compomics.github.io/projects/searchgui.html).
+We used the UniProt _Homo sapiens_ proteome and concatenated the _in silico_ generated altORFs to generate a single search [database file](https://github.com/dvanderwood/AltProteome/blob/master/searchgui_and_peptideshaker_info/Human_UniProt_Ref_Accession_with_altorfs_concatenated_target_decoy.fasta). Further using [SearchGUI](http://compomics.github.io/projects/searchgui.html), a statistical tool that integrates results from multiple database search algorithms for protein identification. Results were processed using [PeptideShaker](http://compomics.github.io/projects/searchgui.html).
 
 ## Search Parameters
 
