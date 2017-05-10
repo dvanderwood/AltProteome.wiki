@@ -8,7 +8,7 @@ We used the UniProt _Homo sapiens_ proteome and concatenated the _in silico_ gen
 
 ## Search Parameters
 
-We used the default SearchGUI parameters for spectrum Matching, Spectrum Annotation, PTM localization, PSM scoring etc. We filtered the peptide lengths between 8-10 amino acids allowing a Precursor Deviation of 10 ppm. For Validation levels we allowed a 1% FDR at the PSM, peptide and protein levels. We used the following search algorithms: OMSSA, MS-GF+, X! Tandem.
+We used the default SearchGUI parameters for Spectrum Matching, Spectrum Annotation, Sequence Matching, PTM localization, PSM scoring, Fraction Analysis, Protein Inference and Import filters. We filtered the peptide lengths between 8-30 amino acids allowing a Precursor Deviation of 10 ppm. For Validation levels we allowed a 1% FDR at the PSM, peptide and protein levels. We used the following peptide search engines: OMSSA, MS-GF+, X! Tandem.
 
 The search settings can be examined in detail in [Hs_mock_test_ref+altorfs.par](https://github.com/dvanderwood/AltProteome/blob/master/searchgui_and_peptideshaker_info/Hs_mock_test_ref%2Baltorfs.par).
 
